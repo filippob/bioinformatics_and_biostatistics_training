@@ -6,7 +6,7 @@
 ### Programme
 
 #### Day 1
-- Introduction to (deep) Neural Networks (DNN)
+- Introduction to Deep Learning (DL) 
 - Introduction to the operational system: Jupiter notebooks, Python modules, Keras/Tensorflow
 - Supervised/unsupervised learning, different models for different problems: regression, classification, segmentation, counting
 
